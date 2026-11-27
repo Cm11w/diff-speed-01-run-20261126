@@ -1,0 +1,8 @@
+{
+  "name": "diff-speed-01-run-20261126",
+  "version": "1.0.0",
+  "description": "A faster drop-in for makefun-diff 1.0.0: the same patch, the same edit script, less CPU.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./main.ts"
+}
